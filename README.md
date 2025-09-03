@@ -77,9 +77,9 @@ The final dashboard was built using **Power BI**, and the data preprocessing was
 
 ## Author
 
-**Aniruddha Singh Yadav**  
-B.Tech, Production and Industrial Engineering – DTU  
-[LinkedIn](https://linkedin.com/in/aniruddhsingh23) | [Email](mailto:aniruddhasinghyadav.pe22b13@dtu.ac.in)
+**Ankit**  
+B.Tech , Civil Engineering – DTU  
+
 
 ---
 
